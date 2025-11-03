@@ -1,0 +1,32 @@
+Base URL:
+http://127.0.0.1:5000/
+
+User
+POST /register → Register a new user
+Example:
+{ "username": "divya", "email": "divya@example.com", "password": "12345" }
+
+POST /login → Login and get token
+Example:
+{ "email": "divya@example.com", "password": "12345" }
+
+
+Posts:
+POST /posts → Create new post (requires token)
+GET /posts → View all posts
+GET /posts/<id> → View one post
+PUT /posts/<id> → Update post (requires token)
+DELETE /posts/<id> → Delete post (requires token)
+
+Comments:
+POST /comments → Add comment (requires token)
+GET /comments/<post_id> → View comments for a post
+PUT /comments/<id> → Update comment (requires token)
+DELETE /comments/<id> → Delete comment (requires token)
+
+Tools Used:
+Python (Flask)
+MySQL (via XAMPP)
+Postman
+VS Code
+JWT (for login authentication)
