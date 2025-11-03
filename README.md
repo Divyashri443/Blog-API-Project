@@ -103,5 +103,5 @@ http://127.0.0.1:5000/
 ✅ GitHub repository with complete code
 
 👩‍💻 Developer:
-Divyashri Nayak
+Divyashri Nayak,
 Full Stack Developer Intern
